@@ -1,0 +1,12 @@
+{
+  "domain": "dtek_oem_outages",
+  "name": "DTEK OEM Outages",
+  "codeowners": ["@EdjOne"],
+  "config_flow": true,
+  "documentation": "https://github.com/EdjOne/ha-dtek-oem-outages",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/EdjOne/ha-dtek-oem-outages/issues",
+  "requirements": [],
+  "version": "0.2.1"
+}
